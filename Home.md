@@ -2,6 +2,8 @@
 
 Host service configurations, installer, and lifecycle handlers to run the WebAPI as a Windows Service.
 
+* **Target Framework:** `net10.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Serilog](https://github.com/ZiolkowskiJakub/DiGi.Serilog/wiki)

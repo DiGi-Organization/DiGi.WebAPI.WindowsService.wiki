@@ -1,5 +1,3 @@
-# DiGi.WebAPI.WindowsService Wiki
-
 Host service configurations, installer, and lifecycle handlers to run the WebAPI as a Windows Service.
 
 * **Target Framework:** `net10.0`
